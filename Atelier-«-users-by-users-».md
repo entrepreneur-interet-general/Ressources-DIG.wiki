@@ -1,4 +1,4 @@
-# Atelier « users by users », quand les utilisateurs finaux construisent leur vision.
+# Quand les utilisateurs finaux construisent leur vision.
 
 ### Objectif majeur
 Permettre de matérialiser la vision (besoins et attentes) des utilisateurs finaux.
