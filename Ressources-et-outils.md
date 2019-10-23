@@ -1,7 +1,13 @@
 # RESSOURCES
 ## Recherche utilisateurs
 
+## Tests utilisateurs
+### Tests guerilla
+
 ## Animation d'ateliers
+### Atelier stratégique
+
+### Sprints
 
 ## Conception
 
