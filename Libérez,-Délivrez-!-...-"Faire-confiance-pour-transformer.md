@@ -1,9 +1,8 @@
-## Compte rendu des échanges
 * _La Semaine de l'innovation publique 2019_
 * _le 28/11/19_
 * _Rapporteur : Benoit Grenier, apprenti MOA, MI/DMAT_
 
-## Sommaire
+### Sommaire
 * [Contexte](#Contexte)
 * [Intervention de Jean Bassères](#Basseres), directeur général de Pôle Emploi depuis 2011.
 * [Intervention de Isaac Getz](#getz), professeur et conférencier (a étudié plus de 300 organisations dans plus de 30 pays) : Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
