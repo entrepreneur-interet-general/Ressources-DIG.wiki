@@ -9,15 +9,16 @@
 * [Questions du public](#questions)
 * [Annexes](#annexes)
 
-## Contexte<a id="Contexte"></a> [↩](#toc)
+## Contexte<a id="Contexte"></a>
 La transformation de l’État est consubstantielle à la transformation de son organisation et de son management. La réflexion sur des modes d’organisation plus ouverts constitue un des axes prioritaires de la transformation des services publics engagée depuis 2 ans avec la certitude que celle-ci ne sera durable que si elle est accompagnée d’un changement profond des modes de fonctionnement. La transformation vers des organisations plus souples, agiles et ouvertes est devenu un indispensable pour répondre aux attentes des usagers, moderniser l’État, renforcer l’efficacité et la qualité des services publics et améliorer le bien-être des agents publics. 
 
 Rien de cela ne sera possible si on ne réussit pas une transformation culturelle, un changement de posture organisé à tous les échelons de l’action de l’État.  Nécessite une participation pleine et entière des agents.
 
 Ce changement de posture peut-il se concrétiser ? Comment faire confiance, responsabiliser, libérer des énergies et des initiatives ? Comment peut-on attendre de ce mouvement une transformation profonde et durable de l’organisation, de l’administration qui remette en son cœur les agents publiques qui la composent ?
 
+[Retour au sommaire](#toc)
 
-## JEAN BASSÈRES<a id="Basseres"></a> [↩](#toc)
+## JEAN BASSÈRES<a id="Basseres"></a>
 Pôle emploi : transformation en profondeur, fondée sur la responsabilisation et la confiance, qui a entre autres permis de redonner des marges de manœuvre et des capacités d’initiatives aux cadres et agents de pôle emploi, et d’améliorer significativement l’efficacité et la qualité du service. 
 
 ### Qu’est-ce qui détermine la mise en œuvre d’une action de transformation par la confiance ?
@@ -47,8 +48,9 @@ Pas tant que ça car :
 * Déploiement de grands projets à venir dans les 3 ans qui viennent : le rythme de déploiement de ces projets, impliquant des changements de paradigmes majeurs, dépendra des agences.
 * Investissement dans les réseaux sociaux d’entreprise (RSE).
 
+[Retour au sommaire](#toc)
 
-## ISAAC GETZ<a id="getz"></a> [↩](#toc)
+## ISAAC GETZ<a id="getz"></a>
 Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
 ### Constats
@@ -72,9 +74,9 @@ Comment bâtir des organisations fondées sur la confiance et la responsabilité
 
 L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] privilégions une politique d’accompagnement et non d’autorité. Un jardinier, pour soutenir la croissance de ses graines, apporte un tuteur… il ne tire pas sur les feuilles pour les faire pousser plus vite ! Un bon manager fait de même : il reconnaît ses collaborateurs dans leurs capacités à prendre des initiatives et décider. », **Pierre-Yves Antras**, DG de haute Savoie Habitat_
 
+[Retour au sommaire](#toc)
 
-
-## Questions du public<a id="questions"></a> [↩](#toc)
+## Questions du public<a id="questions"></a>
 
 ### Quel(s) rôle(s) les dirigeants ont-ils dans la mise en place de cette transformation ?
 **Jean Bassères**
@@ -110,5 +112,10 @@ L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] 
 
 _NB : La transformation doit nécessairement embarquer le top management._
 
+[Retour au sommaire](#toc)
+
+
 ## Annexes<a id="annexes"></a> [↩](#toc)
 1. Taux d’engagement<a id="taux1"></a> : taux de salariés impliqués et épanouis au travail. [↩](#taux0)
+
+[Retour au sommaire](#toc)
