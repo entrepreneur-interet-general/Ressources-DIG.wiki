@@ -5,8 +5,8 @@
 
 ## Sommaire
 * [Contexte](#Contexte)
-* Intervention de Jean Bassères, directeur général de Pôle Emploi depuis 2011.
-* Intervention de Isaac Getz, professeur et conférencier (a étudié plus de 300 organisations dans plus de 30 pays) : Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
+* Intervention de Jean Bassères[Intervention de Jean Bassères](#Basseres), directeur général de Pôle Emploi depuis 2011.
+* Intervention de Isaac Getz[CIntervention de Isaac Getz](#getz), professeur et conférencier (a étudié plus de 300 organisations dans plus de 30 pays) : Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
 ## Contexte<a id="Contexte"></a>
 La transformation de l’État est consubstantielle à la transformation de son organisation et de son management. La réflexion sur des modes d’organisation plus ouverts constitue un des axes prioritaires de la transformation des services publics engagée depuis 2 ans avec la certitude que celle-ci ne sera durable que si elle est accompagnée d’un changement profond des modes de fonctionnement. La transformation vers des organisations plus souples, agiles et ouvertes est devenu un indispensable pour répondre aux attentes des usagers, moderniser l’État, renforcer l’efficacité et la qualité des services publics et améliorer le bien-être des agents publics. 
@@ -16,7 +16,7 @@ Rien de cela ne sera possible si on ne réussit pas une transformation culturell
 Ce changement de posture peut-il se concrétiser ? Comment faire confiance, responsabiliser, libérer des énergies et des initiatives ? Comment peut-on attendre de ce mouvement une transformation profonde et durable de l’organisation, de l’administration qui remette en son cœur les agents publiques qui la composent ?
 
 
-## Jean Bassères 
+## JEAN BASSÈRES<a id="Basseres"></a>
 Pôle emploi : transformation en profondeur, fondée sur la responsabilisation et la confiance, qui a entre autres permis de redonner des marges de manœuvre et des capacités d’initiatives aux cadres et agents de pôle emploi, et d’améliorer significativement l’efficacité et la qualité du service. 
 
 ### Qu’est-ce qui détermine la mise en œuvre d’une action de transformation par la confiance ?
@@ -47,7 +47,7 @@ Pas tant que ça car :
 * Investissement dans les réseaux sociaux d’entreprise (RSE).
 
 
-## ISAAC GETZ
+## ISAAC GETZ<a id="getz"></a>
 Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
 ### Constats
