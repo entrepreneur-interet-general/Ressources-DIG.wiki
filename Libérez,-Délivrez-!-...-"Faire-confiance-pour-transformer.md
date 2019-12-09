@@ -9,7 +9,7 @@
 * [Questions du public](#questions)
 * [Annexes](#annexes)
 
-## Contexte<a id="Contexte"></a>[↩](#toc)
+## Contexte<a id="Contexte"></a> [↩](#toc)
 La transformation de l’État est consubstantielle à la transformation de son organisation et de son management. La réflexion sur des modes d’organisation plus ouverts constitue un des axes prioritaires de la transformation des services publics engagée depuis 2 ans avec la certitude que celle-ci ne sera durable que si elle est accompagnée d’un changement profond des modes de fonctionnement. La transformation vers des organisations plus souples, agiles et ouvertes est devenu un indispensable pour répondre aux attentes des usagers, moderniser l’État, renforcer l’efficacité et la qualité des services publics et améliorer le bien-être des agents publics. 
 
 Rien de cela ne sera possible si on ne réussit pas une transformation culturelle, un changement de posture organisé à tous les échelons de l’action de l’État.  Nécessite une participation pleine et entière des agents.
@@ -17,7 +17,7 @@ Rien de cela ne sera possible si on ne réussit pas une transformation culturell
 Ce changement de posture peut-il se concrétiser ? Comment faire confiance, responsabiliser, libérer des énergies et des initiatives ? Comment peut-on attendre de ce mouvement une transformation profonde et durable de l’organisation, de l’administration qui remette en son cœur les agents publiques qui la composent ?
 
 
-## JEAN BASSÈRES<a id="Basseres"></a>[↩](#toc)
+## JEAN BASSÈRES<a id="Basseres"></a> [↩](#toc)
 Pôle emploi : transformation en profondeur, fondée sur la responsabilisation et la confiance, qui a entre autres permis de redonner des marges de manœuvre et des capacités d’initiatives aux cadres et agents de pôle emploi, et d’améliorer significativement l’efficacité et la qualité du service. 
 
 ### Qu’est-ce qui détermine la mise en œuvre d’une action de transformation par la confiance ?
@@ -48,7 +48,7 @@ Pas tant que ça car :
 * Investissement dans les réseaux sociaux d’entreprise (RSE).
 
 
-## ISAAC GETZ<a id="getz"></a>[↩](#toc)
+## ISAAC GETZ<a id="getz"></a> [↩](#toc)
 Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
 ### Constats
@@ -74,7 +74,7 @@ L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] 
 
 
 
-## Questions du public<a id="questions"></a>[↩](#toc)
+## Questions du public<a id="questions"></a> [↩](#toc)
 
 ### Quel(s) rôle(s) les dirigeants ont-ils dans la mise en place de cette transformation ?
 **Jean Bassères**
@@ -110,5 +110,5 @@ L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] 
 
 _NB : La transformation doit nécessairement embarquer le top management._
 
-## Annexes<a id="annexes"></a>[↩](#toc)
-1. Taux d’engagement<a id="taux1"></a> : taux de salariés impliqués et épanouis au travail.[↩](#taux0)
+## Annexes<a id="annexes"></a> [↩](#toc)
+1. Taux d’engagement<a id="taux1"></a> : taux de salariés impliqués et épanouis au travail. [↩](#taux0)
