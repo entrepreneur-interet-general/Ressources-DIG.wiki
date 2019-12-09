@@ -2,116 +2,99 @@
 * _le 26/11/19_
 * _Rapporteur : Nicolas Patriarca, Designer d'Intérêt Général, MI/DMAT_
 
-### Sommaire
+## Sommaire<a id="toc"></a>
 * [Contexte](#Contexte)
 * [Table ronde sur les expérimentations](#table1) dans la conduite des politiques publiques
 * [Table-ronde autour de témoignages](#gtable2) d’expérimentations
+* [Annexes](#annexes)
 
-## Contexte<a id="Contexte"></a>
+## Contexte<a id="Contexte"></a> [↩](#toc)
 Le recours à l’expérimentation dans les politiques publiques s’est nettement accéléré ces dernières années, notamment depuis son ancrage dans la Constitution en 2003. Pour autant, la France reste loin derrière les pays anglo-saxons ou nordiques. La conduite, l’évaluation ou la généralisation des expérimentations s’y heurtent à de nombreux freins.
 
-Pour aborder ces questions, l’équipe Futurs Publics & la DGEFP2 ont proposé 2 temps d’échange :
-* Une présentation par le Conseil d’État des grandes conclusions de l’étude3 « les expérimentations : comment innover dans la conduite des politiques publiques ? »
+<a id="DGEFP0"></a><a id="etude0"></a>
+Pour aborder ces questions, l’équipe Futurs Publics & la [DGEFP](#DGEFP1) ont proposé 2 temps d’échange :
+* Une présentation par le Conseil d’État des [grandes conclusions de l’étude](#etude1) « les expérimentations : comment innover dans la conduite des politiques publiques ? »
 * Une table-ronde autour de témoignages d’expérimentations passées ou en cours dont :
-** L’expérimentation tout récemment autorisée par l'Assemblée Nationale sur l'usage thérapeutique du cannabis 
-** Les expérimentations menées au LABØ à Marseille
-** Les expérimentations de la DGEFP
-** Les expérimentations recourant aux sciences comportementales
+* l’expérimentation tout récemment autorisée par l'Assemblée Nationale sur l'usage thérapeutique du cannabis ;
+    * les expérimentations menées au LABØ à Marseille ;
+    * les expérimentations de la DGEFP ;
+    * les expérimentations recourant aux sciences comportementales.
 
 
 
-## Table ronde sur les expérimentations dans la conduite des politiques publiques<a id="table1"></a>
-Pôle emploi : transformation en profondeur, fondée sur la responsabilisation et la confiance, qui a entre autres permis de redonner des marges de manœuvre et des capacités d’initiatives aux cadres et agents de pôle emploi, et d’améliorer significativement l’efficacité et la qualité du service. 
+## Table ronde sur les expérimentations dans la conduite des politiques publiques<a id="table1"></a> [↩](#toc)
+Une présentation par Thomas Janicot, Auditeur au Conseil d’État et rapporteur général adjoint du rapport « les expérimentations : comment innover dans la conduite des politiques publiques ? » commandé par le Premier Ministre.
 
-### Qu’est-ce qui détermine la mise en œuvre d’une action de transformation par la confiance ?
-Répondre à cette interrogation nécessite de se poser la question suivante : Que peut-on faire pour que les individus aient plus envie d’aller travailler ? (ce qui bénéfique à la fois pour eux et pour l’organisation).
+<a id="essoc0"></a><a id="duflo0"></a>
+Les expérimentations ont maintenant un cadre définit par la [loi ESSOC](#essoc1). De fait, expérimenter est maintenant un élément de conduite de politique publique qui a acquis légitimité avec les initiatives politiques (Hollande et Macron), réalité avec l’adoption de la logique « bottom-up », et visibilité avec le prix Nobel d’[Esther Duflo](#duflo1).
 
-### Conditions importantes pour réussir une transformation par la confiance
-**Donner du sens et être clair sur la stratégie** : besoin de feuilles de routes stratégiques transparentes et claires, qui soient partagées par le plus grand nombre.
-* _Premier plan_ de transformation chez Pôle Emploi : Top-bottom
-* _Deuxième plan_ : plus associatif
-* T_roisième plan_ : changement d’approche  partir des attentes des collaborateurs : lancement de 4 500 ateliers en agences (27 000 collaborateurs sur 55 000 ont participé aux échanges).
+### Bilan quantité : c’est déjà énorme
+* En place depuis 2003, tous les secteurs, sauf la fiscalité, sont porteurs.
+* Depuis 2017, il y a une accélération de la pratique avec 103 expérimentations faites ou en cours.
 
-**Développer des marges de manœuvre**
-* Chez Pôle Emploi, une expérience a été menée pendant 18 mois auprès de 15 agences qui ont eu pour consigne : « Faites ce que vous voulez ». =>  Expérience très riche, qui a dépassé les attentes et a permis de découvrir de nouveaux potentiels. De fait, une forte capitalisation a été faite sur cette expérience.
-* A l’issue de cette expérience, il a été possible de définir un socle de services et d’organisation des agences. Au-delà de ce socle, ces dernières sont libres de s’organiser. 
+### Bilan qualité : très moyen
+Le temps politique n’est pas le temps de l’expérimentation :
+* Non-respect des temps de l’expérimentation via des prises de décisions ou d’abandon avant la fin l’expérimentation
+* Carence méthodologique et disparité de mise en œuvre des principes scientifiques.
+* Pas d’engagement des citoyens  ou d’interrogation vers les citoyens.
+* Biais cognitif entre demandeurs, testeurs et valideurs (souvent les mêmes).
 
-**Limiter les référentiels**
-* Pôle Emploi jugera de la réussite de ce plan de transformation par les résultats (on parle de pilotage sur les résultats).  A cet effet, des objectifs publics portant sur l’opérationnel et le social ont été définis et permettent de comparer les agences entre elles afin d’améliorer les performances. Objectif final : la satisfaction des usagers.
+### Les axes d’amélioration
+* Faire moins d’expérimentation mais faire mieux.
+* Création d’un guide des principes essentiels pour les prochaines expérimentations.
+* Favoriser le recueil des données en amont et en aval de l’expérimentation. Exemple : voir si cela a déjà été fait avant.
 
-_NB : Les mouvements de transformation peuvent très déstabilisants pour le management, c’est pourquoi ils nécessitent une acculturation et un accompagnement. Néanmoins, une fois mis en initiée, la transformation fonctionne : aucun manager n’a envie de revenir en arrière. Elle est également génératrice de satisfaction énorme, et permet, par exemple, de découvrir des talents insoupçonnés._
-
-Les fonctions supports sont mises au service du réseau et sont impliquées dans la démarche.
-
-### Ces démarches suscitent-elles du scepticisme ?
-Pas tant que ça car :
-* Développement important de la culture de l’innovation.
-* Efficacité du plan de transformation jugé sur les actes.
-* Déploiement de grands projets à venir dans les 3 ans qui viennent : le rythme de déploiement de ces projets, impliquant des changements de paradigmes majeurs, dépendra des agences.
-* Investissement dans les réseaux sociaux d’entreprise (RSE).
-
-
-## ISAAC GETZ<a id="getz"></a>
-Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
-
-### Constats
-* D’après Gallup, le taux d’engagement1 des salariés dans leur travail est très faible en France (6%), alors qu’à l’inverse le taux de désengagement est très élevé (25%).
-* Les salariés désengagés, en plus d’être malheureux au travail, ont tendance à saboter le travail de leurs collaborateurs. 
-* Première cause de stress au travail : le manque de contrôle sur ses tâches et les tensions avec la hiérarchie.
-
-![Sondage de 2017 sur l'engagement des employés](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_sip2019_LiberezDelivrez.png)
-
-### Comment transformer des organisations fondées sur la méfiance et le contrôle en organisation construites sur les principes de confiance, de liberté, et de subsidiarité ?
-« Une société [humaine] bonne voit le jour lorsque beaucoup de gens réalisent leur potentiel grâce à des contributions nombreuses et variées. », Robert Greenleaf
-
-**S’il n’existe pas de méthode, certaines caractéristiques se retrouvent au sein de toutes les organisations libérées :**
-* Égalité intrinsèque : faire confiance aux individus, déléguer, ne pas diriger leur travail.
-* Réalisation de soi.
-* Auto-direction : les individus n’aiment pas se voir imposer du travail et n’aiment pas être contrôlés.
-
-**Conséquence sociale majeure** : Pour motiver leur salariés, les cadres dirigeants et managers doivent arrêter de motiver  => Plutôt qu’ordonner et contrôler, ils doivent se mettre aux services de leurs employés. Isaac Getz parle dès lors de « leaders jardiniers ».
-
-> _« Le grand leader est d'abord perçu comme un serviteur, et ce simple fait est la clé de sa grandeur. », **Robert Greenleaf**_
-
-L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] privilégions une politique d’accompagnement et non d’autorité. Un jardinier, pour soutenir la croissance de ses graines, apporte un tuteur… il ne tire pas sur les feuilles pour les faire pousser plus vite ! Un bon manager fait de même : il reconnaît ses collaborateurs dans leurs capacités à prendre des initiatives et décider. », **Pierre-Yves Antras**, DG de haute Savoie Habitat_
+### Interventions du public 
+* Pas assez de moyen et d’envie pour aller chercher les usagers durant l’expérimentation.
+* Si l’expérimentation est valide, trop peu de moyen pour changer d’échelle et généraliser à l’ensemble des usagers.
+* Trop d’expérimentations « in-house »
 
 
 
-## Questions du public
+## Table-ronde autour de témoignages d’expérimentations passées ou en cours<a id="table2"></a> [↩](#toc)
 
-### Quel(s) rôle(s) les dirigeants ont-ils dans la mise en place de cette transformation ?
-**Jean Bassères**
-* Les dirigeants doivent donner envie, convaincre du bienfait de cette transformation.
-* Ils doivent également accompagner les managers au cours de cette phase de transition qui remet en cause le management traditionnel.
-* Ils défendent aussi le droit à l’essai (exemple : The Voice entre demandeurs d’emplois et employeurs, tous volontaires – initiative prise par 10 agences sur 900  scandale dans les médias mais soutien de la direction de Pôle Emploi aux agences afin qu’aucune remise en cause de l’innovation ne soit possible).
-* Écouter et prendre en compte les demandes issues du collectif.
+### Les intervenants 
+<a id="ansm0"></a>
+**Nathalie Richard**, Directrice adjointe des médicaments en neurologie, psychiatrie, antalgie, rhumatologie, pneumologie, ORL, ophtalmologie et stupéfiants à [l'Agence nationale de sécurité du médicament](#ansm1) et **Mado Gilanton** Présidente de l'association APAISER S&C et membre du comité scientifique temporaire de l'expérimentation sur le cannabis à usage thérapeutique.
+
+<a id="paca0"></a>
+**Marthe Pommié**, Directrice de la plateforme modernisation au Secrétariat Général pour les Affaires Régionales la Préfecture de la région Provence-Alpes-Côte-d’Azur et responsable du [LABØ](#paca1).
+
+**Maylis Dupont**, Adjointe en charge du pôle Expérimentation et innovation inclusive Département de la stratégie de la DGEFP.
+
+<a id="ditp0"></a>
+**Mariam Chammat**, Chercheuse en neurosciences cognitives et chef de projet Sciences comportementales à la [DITP](#ditp1).
+
+### Les difficultés partagées par tous
+* **Trop puriste** : Est-ce pertinent de tout tester avec une méthodologie scientifique ? Peut-on proposer, selon le contexte, des moyens moins lourds ((temps long) et moins gourmands (coût, etc) et aussi efficace ?
+* Éthique
+* **L’écart entre la sphère politiques et le terrain du public / des usagers**. Les premiers imposent des cycles courts là où l’expert demande un cycle long. Existe-il et peut-on envisager un juste milieu « cycle moyen » ?
+* **Confusion entre innovation et expérimentation**.
+* **L’oubli de la démarche centrée utilisateur** (dialogue participatif, partie prenante de l’expérimentation, etc), fait fuir les experts et les usagers.  
+
+### Les recommandations conseillées par tous
+* **Bien cadrer les moyens et la méthodologie** pour être le plus efficace dans l’expérimentation.
+* **Aligner les acteurs clés** sur la nécessité de laisser le temps de l’expérimentation aboutir.
+* **Faire monter en compétences les acteurs clés sur l’usage**, à terme, des résultats et leur mise en œuvre.
+* **Généraliser avec un cadre à échelle**.
+* **Savoir apprendre et valoriser des échecs** : apprendre à débrancher (service, projet, etc.) quand les indicateurs ne sont pas ceux attendus.
+* **Faire confiance aux agents** : premier moteur de l’action publique.
+* **Faire confiance aux usagers** : premier vecteur de l’application des expérimentations et de leur généralisation. 
 
 
-### Comment concilier budget et innovation ?
-**Jean Bassères**
-* La contrainte budgétaire n’a pas représenté un frein pour Pôle Emploi qui a su s’adapter à partir de l’enveloppe budgétaire qui lui était attribuée. 
-**Isaac Getz**
-* Il est aussi nécessaire d’éduquer les employés sur les coûts de la transformation.
+## Annexes<a id="annexes"></a> [↩](#toc)
+1. Extrait du site modernisation.gouv.fr : [Voir l'extrait](https://www.modernisation.gouv.fr/la-semaine-de-linnovation-publique/programme/programme-2019/experimenter-pour-mieux-innover)
 
+2. <a id="DGEFP1"></a>DGEFP : Direction Générale à l'Emploi et à la Formation Professionnelle : [Voir le site travail-emploi.gouv.fr](https://travail-emploi.gouv.fr/), [Voir la publication spécifique à la DGEFP](https://travail-emploi.gouv.fr/ministere/organisation/article/dgefp-delegation-generale-a-l-emploi-et-a-la-formation-professionnelle) [↩](#DGEFP0)
 
-### Les principes de transformation évoqués sont-ils transposables aux administrations, car je ne vois pas de managers autour de moi ?
-**Jean Bassères**
-* Oui, ces principes sont transposables aux administrations puisque les administrateurs civils comme les énarques disposent de capacités managériales. Il faut toutefois repenser l’ensemble de la chaîne hiérarchique des administrations.
+3.  <a id="etude1"></a>Les grandes conclusions de l'étude sur les expérimentations par le Conseil d’État : [Voir la publication sur vie-publique.fr](https://www.vie-publique.fr/rapport/271233-les-experimentations-innover-dans-la-conduite-des-politiques-publiques) [↩](#etude0)
 
->_« Je suis aujourd’hui frappé par les chaînes hiérarchiques dans les ministères. C’est du délire », **Jean Bassères**_
+4. <a id="essoc1"></a>loi ESSOC : [Voir la publication sur modernisation.gouv.fr](https://www.modernisation.gouv.fr/home/loi-essoc-faire-le-pari-dune-relation-apaisee-entre-les-usagers-et-leurs-administrations), [Voir la publication sur legifrance.gouv.fr](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037307624&categorieLien=id)  [↩](#essoc0)
 
-**Isaac Getz**
-* N’oubliez pas qu’un leader peut être à tous les niveaux.
+5. <a id="duflo1"></a>Esther Duflo : [Voir la fiche wikipedia](https://fr.wikipedia.org/wiki/Esther_Duflo) [↩](#duflo0)
 
->_« Deuxième exemple qui m’a toujours marqué dans l’administration de l’Etat, et j’essaye de lutter contre au sein de Pôle Emploi : quand je vais à des réunions j’emmène avec moi la personne qui connaît le sujet […]. Parce que cette idée, dans l’administration, que c’est le sous-directeur qui va aux réunions alors qu’il ne connait pas [le sujet]… et que souvent comme l’Etat est super bien organisé, quand il y a une RIM, il l’apprend la veille pour le lendemain et se fait briefer mal d’un sujet qu’il ne connaît pas. Et quand on pense que des décisions sont prises à l’occasion de réunions où des gens comme ça y sont, ça fout la trouille.» **Jean Bassères**_
+6. <a id="ansm1"></a>l'Agence nationale de sécurité du médicament (ANSM) : [Voir le site](https://ansm.sante.fr/) [↩](#ansm0)
 
+7. <a id="paca1"></a>le LABØ et Marthe Pommié : [Voir article sur prefectures-regions.gouv.fr](http://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/Actualites/Les-agents-publics-innovent-en-Provence-Alpes-Cote-d-Azur)  [↩](#paca0)
 
-### Qu’est-ce qui donne envie au directeur général d’initier une transformation d’ampleur telle qu’évoquée au cours de cette table ronde ? Comment les agents peuvent-ils initier le changement au sein de l’administration ?
-
-**Jean Bassères**
-* Dès mon arrivée à Pôle Emploi, j’ai lancé une politique, assez classique, de déconcentration des services => La politique d’innovation plus ambitieuse s’est mise en place petit à petit. Un premier projet intitulé « agence de demain », a ainsi débouché sur le programme carte blanche. 
-
-_NB : La transformation doit nécessairement embarquer le top management._
-
-## Annexes
-1. Taux d’engagement : taux de salariés impliqués et épanouis au travail.
+8. <a id="ditp1"></a>DITP et Mariam Chammat : [Voir article sur modernisation.gouv.fr](https://www.modernisation.gouv.fr/outils-et-methodes-pour-transformer/transition-ecologique-et-sciences-comportementales-3-questions-a-mariam-chammat-et-stephan-giraud-chefs-de-projets-a-la-ditp)  [↩](#ditp0)
