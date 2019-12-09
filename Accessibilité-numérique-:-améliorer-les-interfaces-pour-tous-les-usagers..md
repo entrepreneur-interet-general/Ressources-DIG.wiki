@@ -123,6 +123,51 @@ Les 4 intervenants ci-dessous sont les représentants de service numérique qui 
 ![Photo des intervenants de la table ronde « S’inspirer des apprentissages de 4 organismes publics sur l’accessibilité numérique ».](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_sip2019_sinspirer.jpeg "Photo des intervenants de la table ronde")
 _Photo des intervenants de la table ronde « S’inspirer des apprentissages de 4 organismes publics sur l’accessibilité numérique »..
 
+### Emmanuelle Bouillier (Ministère de l’Intérieur)
+Actions menées pour le site : https://programme-candidats.interieur.gouv.fr/
+•	Vocaliser des PDF en construisant, dès la source, des fichiers qui sont exploitables. Exemple : les professions de foi des candidats.
+•	Fournir une version FALC
+
+#### Remarques
+•	Point positif : globalement tous les candidats répondent à cette demande
+•	Point négatif : difficile d’automatiser à échelle.
+
+
+### Alain Batifol (DILA)
+Actions menées pour https://www.service-public.fr/
+•	Tous les acteurs sont formés et, bientôt, passeront la certification OPQUAST.
+•	Utiliser l’agile comme support d’intégration facilitant la prise en compte de l’accessibilité : cycle cours, rédaction de user story, etc. Ne pas attendre la fin du projet ou un audit pour agir.
+
+#### Remarques
+•	Point positif : la volonté en interne d’obtenir le label a eu un effet fédérateur et motivant pour toute l’équipe.
+•	Point négatif : beaucoup de savoir-faire passe par des prestataires. Sur le long terme, cela pose des problèmes dans le transfert de compétences.
+
+
+### Daniel Olçomendy (Élu)
+Actions menées pour la communauté de Communes du Pays Basque
+•	le site vient d’être lancé. 
+•	En plus d’une volonté politique, et même si certains sont frileux, soutenir et porter le discours par les contributeurs. Les facteurs clés sont la sensibilisation et la formation.
+
+#### Remarques
+•	Conseils : la parole d’expert a besoin d’être vulgarisée. 
+•	Conseils : toujours prendre en compte les infos des utilisateurs car la progression vient aussi de nos erreurs.
+
+
+### Sabrina Helaine (CNAF)
+Actions menées pour la CNAF
+* Embarquer les services (dans le même sens) via des audits et des actions d’amélioration ciblées et en continue.
+* Création d’une digital factory avec 6 designers et 6 chefs de projets pour structurer la démarche d’accessibilité avec de l’Agile.
+* Continuer à promouvoir et à faire des tests avec des usagers en situation de handicap.
+
+#### Remarques
+* Conseils : la parole d’expert a besoin d’être vulgarisée. 
+* Conseils : toujours prendre en compte les infos des utilisateurs car la progression vient aussi de nos erreurs.
+* Conseils : aire des tests avec des usagers en situation de handicap.
+
+
+
+
+
 
 
 ## Annexes<a id="annexes"></a> [↩](#toc)
