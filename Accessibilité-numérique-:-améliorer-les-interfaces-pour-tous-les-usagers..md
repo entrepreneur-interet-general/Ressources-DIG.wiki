@@ -1,102 +1,137 @@
 * _La Semaine de l'innovation publique 2019_
 * _le 28/11/19_
 * _Rapporteur : Nicolas Patriarca, Designer d'Intérêt Général, MI/DMAT_
+* _les informations ci-dessous sont des notes brutes prises en séance. il ne tient qu'a nous de les améliorer._
+* _la transcription complète  est disponible sur [ce lien](https://design.numerique.gouv.fr/docs/29-11-2019-transcription/) incluant des liens vers une captation vidéo._
 
 ## Sommaire<a id="toc"></a>
 * [Contexte](#Contexte)
-* Résumé de l’intervention de Cédric O
-* Réinventer notre approche de l’accessibilité en s’inspirant du privé : table ronde avec Google, Microsoft, Open Source Politics, Orange, SimplonProd et Tanaguru 
-* Label e-accessible : Table ronde autour des apprentissages de 5 organismes publics labellisés
-* RGAA 4.0 : Présentation du référentiel général d’amélioration de l’accessibilité
+* Résumé de l’[intervention de Cédric O](#cedrico)
+* [Réinventer notre approche de l’accessibilité](#approche) en s’inspirant du privé : table ronde avec Google, Microsoft, Open Source Politics, Orange, SimplonProd et Tanaguru 
+*  [Label e-accessible](#label) : Table ronde autour des apprentissages de 5 organismes publics labellisés
+*  [RGAA 4.0](#rgaa) : Présentation du référentiel général d’amélioration de l’accessibilité
 * [Annexes](#annexes)
 
+
 ## Contexte<a id="Contexte"></a> [↩](#toc)
-Le recours à l’expérimentation dans les politiques publiques s’est nettement accéléré ces dernières années, notamment depuis son ancrage dans la Constitution en 2003. Pour autant, la France reste loin derrière les pays anglo-saxons ou nordiques. La conduite, l’évaluation ou la généralisation des expérimentations s’y heurtent à de nombreux freins.
 
-<a id="DGEFP0"></a><a id="etude0"></a>
-Pour aborder ces questions, l’équipe Futurs Publics & la [DGEFP](#DGEFP1) ont proposé 2 temps d’échange :
-* Une présentation par le Conseil d’État des [grandes conclusions de l’étude](#etude1) « les expérimentations : comment innover dans la conduite des politiques publiques ? »
-* Une table-ronde autour de témoignages d’expérimentations passées ou en cours dont :
-* l’expérimentation tout récemment autorisée par l'Assemblée Nationale sur l'usage thérapeutique du cannabis ;
-    * les expérimentations menées au LABØ à Marseille ;
-    * les expérimentations de la DGEFP ;
-    * les expérimentations recourant aux sciences comportementales.
+### L’innovation publique, c’est quoi ?
+L’innovation publique est un mouvement de fond qui irrigue le secteur public : elle désigne une administration en mouvement, qui promeut l’innovation dans les services publics, de la conception à la mise en œuvre des politiques publiques. Ce mouvement est fait d’initiatives concrètes, tant pour l’usager que pour l’administration elle-même, portées par les acteurs publics (services de l’État, opérateurs, collectivités, hôpitaux) sur l’ensemble du territoire, et dans toutes les administrations.
+L’innovation publique est un vecteur de réussite de la transformation de l’administration française dans le cadre de la réforme de l’État.
 
+<a id="berners1"></a>
+### Qu'est-ce que l'accessibilité pour le web ?
+> _"Mettre le Web et ses services à la disposition de tous les individus, quels que soient leur matériel ou logiciel, leur infrastructure réseau, leur langue maternelle, leur culture, leur localisation, géographique, ou leurs aptitudes physiques ou mentales", **[Tim Berners-Lee](#berners)**_
 
+![Photo de Tim Berners-Lee datée de 2010](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_tim_Berners-Lee_2010.jpg "Photo de Tim Berners-Lee datée de 2010")
 
-## Table ronde sur les expérimentations dans la conduite des politiques publiques<a id="table1"></a> [↩](#toc)
-Une présentation par Thomas Janicot, Auditeur au Conseil d’État et rapporteur général adjoint du rapport « les expérimentations : comment innover dans la conduite des politiques publiques ? » commandé par le Premier Ministre.
+### L’état des lieux en France
+* Sans prise en compte de leurs conditions, les personnes en situation de handicap, et leurs proches, peuvent se sentir exclues par la collectivité.
+* Parmi les 20 % des français en situation de handicap, visible ou invisible, petit ou grand : 
+	* 5 sont à mobilité réduite ;
+	* 1 se déplace en fauteuil ;
+	* 1 souffre d’un handicap mental, cognitif et psychique. 
 
-<a id="essoc0"></a><a id="duflo0"></a>
-Les expérimentations ont maintenant un cadre définit par la [loi ESSOC](#essoc1). De fait, expérimenter est maintenant un élément de conduite de politique publique qui a acquis légitimité avec les initiatives politiques (Hollande et Macron), réalité avec l’adoption de la logique « bottom-up », et visibilité avec le prix Nobel d’[Esther Duflo](#duflo1).
-
-### Bilan quantité : c’est déjà énorme
-* En place depuis 2003, tous les secteurs, sauf la fiscalité, sont porteurs.
-* Depuis 2017, il y a une accélération de la pratique avec 103 expérimentations faites ou en cours.
-
-### Bilan qualité : très moyen
-Le temps politique n’est pas le temps de l’expérimentation :
-* Non-respect des temps de l’expérimentation via des prises de décisions ou d’abandon avant la fin l’expérimentation
-* Carence méthodologique et disparité de mise en œuvre des principes scientifiques.
-* Pas d’engagement des citoyens  ou d’interrogation vers les citoyens.
-* Biais cognitif entre demandeurs, testeurs et valideurs (souvent les mêmes).
-
-### Les axes d’amélioration
-* Faire moins d’expérimentation mais faire mieux.
-* Création d’un guide des principes essentiels pour les prochaines expérimentations.
-* Favoriser le recueil des données en amont et en aval de l’expérimentation. Exemple : voir si cela a déjà été fait avant.
-
-### Interventions du public 
-* Pas assez de moyen et d’envie pour aller chercher les usagers durant l’expérimentation.
-* Si l’expérimentation est valide, trop peu de moyen pour changer d’échelle et généraliser à l’ensemble des usagers.
-* Trop d’expérimentations « in-house »
+![Sur 100 français, 20 ont un handicap](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_accessibilite_chiffres.png "Sur 100 français, 20 ont un handicap")
 
 
+<a id="1102051"></a>
+### La loi handicap du 11 février 2005-
+La [loi portant sur l'égalité des droits et des chances](#1102050), la participation et la citoyenneté des personnes handicapées, définit le handicap comme suit dans son article 114 : « Constitue un handicap, au sens de la présente loi, toute limitation d'activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d'une altération substantielle, durable ou définitive d'une ou plusieurs fonctions physiques, sensorielles, mentales, cognitives ou psychiques, d'un polyhandicap ou d'un trouble de santé invalidant. ».
 
-## Table-ronde autour de témoignages d’expérimentations passées ou en cours<a id="table2"></a> [↩](#toc)
+<a id="cedrico"></a>
+## Résumé de l’intervention de Cédric O [↩](#toc)
+Jusque-là, les politiques publiques ont suivi une approche quantitative, peut-être comme réponse à la pression médiatique, pour produire un maximum de contenu, de procédure dématérialisée.
 
-### Les intervenants 
-<a id="ansm0"></a>
-**Nathalie Richard**, Directrice adjointe des médicaments en neurologie, psychiatrie, antalgie, rhumatologie, pneumologie, ORL, ophtalmologie et stupéfiants à [l'Agence nationale de sécurité du médicament](#ansm1) et **Mado Gilanton** Présidente de l'association APAISER S&C et membre du comité scientifique temporaire de l'expérimentation sur le cannabis à usage thérapeutique.
+Cette approche […dont la réussite n’est pas toujours au rdv…] a mis de côté beaucoup de personnes et laisse sur le terrain un sentiment de désertion des services publiques. Or avec un agent de terrain, vous pouvez gérer les exceptions. Avec un service dématérialisé, si vous n’est pas dedans, vous êtes exclu. C’est le cas des personnes en situations de handicap.
 
-<a id="paca0"></a>
-**Marthe Pommié**, Directrice de la plateforme modernisation au Secrétariat Général pour les Affaires Régionales la Préfecture de la région Provence-Alpes-Côte-d’Azur et responsable du [LABØ](#paca1).
+Pour faire simple, le numérique ne résout pas tout et la démarche initiale de l’état à créer une fracture avec et entre les citoyens.
 
-**Maylis Dupont**, Adjointe en charge du pôle Expérimentation et innovation inclusive Département de la stratégie de la DGEFP.
+Certes il y a des raisons de s’inquiéter, cependant il y a une prise conscience : 
+* les bonnes pratiques infusent, comme tester les interfaces avec tous les usagers ;
+* le référentiel RGAA ;
+* la création d’un panel d’utilisateurs dédié à ces usages ;
+* le travail avec les organismes de formation et faire confiance aux nouveaux arrivants : designers, développeurs, etc qui sont conscients et moteurs de ces sujets ;
+* le label « e-accessible ».
 
-<a id="ditp0"></a>
-**Mariam Chammat**, Chercheuse en neurosciences cognitives et chef de projet Sciences comportementales à la [DITP](#ditp1).
+<a id="approche"></a>
+## Réinventer notre approche de l’accessibilité en s’inspirant du privé [↩](#toc)
 
-### Les difficultés partagées par tous
-* **Trop puriste** : Est-ce pertinent de tout tester avec une méthodologie scientifique ? Peut-on proposer, selon le contexte, des moyens moins lourds ((temps long) et moins gourmands (coût, etc) et aussi efficace ?
-* Éthique
-* **L’écart entre la sphère politiques et le terrain du public / des usagers**. Les premiers imposent des cycles courts là où l’expert demande un cycle long. Existe-il et peut-on envisager un juste milieu « cycle moyen » ?
-* **Confusion entre innovation et expérimentation**.
-* **L’oubli de la démarche centrée utilisateur** (dialogue participatif, partie prenante de l’expérimentation, etc), fait fuir les experts et les usagers.  
+![Photo des intervenants de la table ronde « Réinventer notre approche de l’accessibilité en s’inspirant du privé »](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_sip2019_reinventer.jpeg "Photo des intervenants de la table ronde")
+_Photo des intervenants de la table ronde « Réinventer notre approche de l’accessibilité en s’inspirant du privé »._
 
-### Les recommandations conseillées par tous
-* **Bien cadrer les moyens et la méthodologie** pour être le plus efficace dans l’expérimentation.
-* **Aligner les acteurs clés** sur la nécessité de laisser le temps de l’expérimentation aboutir.
-* **Faire monter en compétences les acteurs clés sur l’usage**, à terme, des résultats et leur mise en œuvre.
-* **Généraliser avec un cadre à échelle**.
-* **Savoir apprendre et valoriser des échecs** : apprendre à débrancher (service, projet, etc.) quand les indicateurs ne sont pas ceux attendus.
-* **Faire confiance aux agents** : premier moteur de l’action publique.
-* **Faire confiance aux usagers** : premier vecteur de l’application des expérimentations et de leur généralisation. 
+### Vincent Aniort (Orange)
+
+#### Les actions porteuses
+* Une volonté hiérarchique de répondre aux besoins des usagers en situation de handicap.
+* Une équipe de 10 à 15 personnes dédiée aux questions de l’accessibilité et dont les actions sont centralisées.
+* En plus de l’équipe dédiée, des référents locaux sont présents dans les grands services qui diffusent (à la machine à café !) les bonnes idées et font le lien entre les stratégies du groupe et celle à leur échelle.
+* Un budget est provisionné chaque année et, jusqu’à présent, il a toujours augmenté.
+* La prise en compte de l’accessibilité dès le début permet de développer plus vite et pour tous.
+* Des initiatives de veilles techniques sont faites pour proposer toujours plus de solutions.
+* Des recrutements et des formations de développeurs dont le bénéfice permet une prise en compte « bottom-up ».
+* Un Slack (application de collaboration d'entreprise) dédié, ouvert à tous les acteurs pour partager les bonnes pratiques.
+ 
+#### Les freins identifiés
+* Faire entrer l’accessibilité chez Orange c’est compliqué : Orange c’est gros. C’est international et cela fait beaucoup de monde. La parole et l’ambition a du mal à infuser. Oui ça avance, mais ça prend du temps.
+* Il y a une méconnaissance du sujet accessibilité par une majorité des chefs de projet.  Non pas qu’ils ne veulent pas, c’est qu’ils ne savent pas que cela existe. 
+* La sécurité, qui prédomine dans les débats, relègue l’accessibilité comme étant un problème (ex : captcha) au lieu de l’inclure comme un facteur clé.
+
+### Julie Moyart (Tanaguru)
+
+#### Les freins identifiés
+En tant qu’acteur en France et à l’international, le travail d’audit et de conseil permet de prendre conscience de l’ampleur du travail à accomplir :
+* La non-homogénéité des référentiels entre le RGAA et le WGAG, sachant que le RGAA est basé sur WCAG (Règles pour l'accessibilité des contenus Web) ;
+* L’accompagnement est le meilleur levier de prise en compte de l’accessibilité.
+* La formation est un point d’entrée mais pas une finalité.
+
+
+#### Clément Eulry (Google)
+
+#### Les freins identifiés
+* C’est dur de faire avancer l’accessibilité, même chez Google. Cependant le fonctionnement « bottom-up » est actif et agit sur les décisions, la formation et le partage de bonnes pratiques autour de l’accessibilité.
+* Aujourd’hui, il n’y a pas de coordination à l’international. Néanmoins, Google fait de son mieux, tous les jours.
+
+
+### Mathieu Delemme (SimplonProd)
+
+#### Les freins identifiés
+* Tout n’est pas noir, et heureusement ça bouge, mais 2 choses récurrentes freinent : 
+* Le manque de culture du client (privé et public) qui demande à avoir des outils conformes aux normes d’accessibilité mais uniquement par contrainte à la loi. Cette posture crée des biais opérationnels, via des stratégies en correctifs et non en inclusions, et des biais budgétaires.
+* La formation durant l’enseignement est insuffisante.
+
+#### Les points d’espoir 
+Les carences sont partout, et, oui, il faut s’appuyer sur les sachants (designers, experts, etc). Pour les appuyer, il faut aussi renforcer les compétences des acteurs clés (RH, budgets, etc) pour une prise de conscience et une inclusion dès le début du projet.
+
+
+### Questions du public sur les moyens de réduire la facture numérique 
+* **Réponse Clément Eurly** :  Google a créé 5 centres de formation appelés « ateliers numériques » qu’environ 100 000 personnes en 2019 ont fréquentés.
+* **Réponse de Virgile Deville** (Open Source Politics) : Les réseaux associatifs et autres coopératives fournir, selon modalités, des chèques formation.
+
+<a id="label0"></a>
+## Le label e-accessibilité
+Destiné à valoriser la prise en compte de l'accessibilité numérique au sein des sites et applications web, le label « [e-accessible](#label1) » est une des mesures accompagnant le RGAA.
+
+![Pictogramme du label e-accessible](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_e-accessible_logo.png "Pictogramme du label e-accessible")
+_Pictogramme du label qui apparaitra sur les sites lauréats._
+
+Les 4 intervenants ci-dessous sont les représentants de service numérique qui ont reçu le label. En ce qui concerne l’accessibilité, tous sont d’accord pour dire : 
+* C’est sujet de service public. Une démarche dont doit se saisir le politique pour encourager et soutenir ces actions ;
+* C’est un besoin pour tous les usagers car chacun a, dans son cercle de proche, des personnes en situation de handicap.
+
+
+![Photo des intervenants de la table ronde « S’inspirer des apprentissages de 4 organismes publics sur l’accessibilité numérique ».](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_sip2019_sinspirer.jpeg "Photo des intervenants de la table ronde")
+_Photo des intervenants de la table ronde « S’inspirer des apprentissages de 4 organismes publics sur l’accessibilité numérique »..
+
 
 
 ## Annexes<a id="annexes"></a> [↩](#toc)
-1. Extrait du site modernisation.gouv.fr : [Voir l'extrait](https://www.modernisation.gouv.fr/la-semaine-de-linnovation-publique/programme/programme-2019/experimenter-pour-mieux-innover)
+1. Semaine de l'innovation publique 2019 : [Voir le programme sur modernisation.gouv.fr](https://www.modernisation.gouv.fr/la-semaine-de-linnovation-publique/presentation-de-la-semaine-de-linnovation-publique)
 
-2. <a id="DGEFP1"></a>Direction Générale à l'Emploi et à la Formation Professionnelle (DGEFP) : [Voir le site travail-emploi.gouv.fr](https://travail-emploi.gouv.fr/), [Voir la publication spécifique à la DGEFP](https://travail-emploi.gouv.fr/ministere/organisation/article/dgefp-delegation-generale-a-l-emploi-et-a-la-formation-professionnelle) [↩](#DGEFP0)
+2. <a id=berners1"></a>Tim Berners-Lee : [Voir la fiche wikipedia](https://fr.wikipedia.org/wiki/Tim_Berners-Lee) [↩](#berners0)
 
-3.  <a id="etude1"></a>Les grandes conclusions de l'étude sur les expérimentations par le Conseil d’État : [Voir la publication sur vie-publique.fr](https://www.vie-publique.fr/rapport/271233-les-experimentations-innover-dans-la-conduite-des-politiques-publiques) [↩](#etude0)
+3. <a id="1102050"></a>La loi handicap du 11 février 2005 :  [voir le programme sur modernisation.gouv.fr](https://fr.wikipedia.org/wiki/Handicap_en_France, https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000809647) [↩](#1102051)
 
-4. <a id="essoc1"></a>loi ESSOC : [Voir la publication sur modernisation.gouv.fr](https://www.modernisation.gouv.fr/home/loi-essoc-faire-le-pari-dune-relation-apaisee-entre-les-usagers-et-leurs-administrations), [Voir la publication sur legifrance.gouv.fr](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037307624&categorieLien=id)  [↩](#essoc0)
+4. <a id="label1"></a>le label e-accessibilité : [voir le détail sur modernisation.gouv.fr](http://references.modernisation.gouv.fr/e-accessible) [↩](#label0)
 
-5. <a id="duflo1"></a>Esther Duflo : [Voir la fiche wikipedia](https://fr.wikipedia.org/wiki/Esther_Duflo) [↩](#duflo0)
-
-6. <a id="ansm1"></a>l'Agence nationale de sécurité du médicament (ANSM) : [Voir le site](https://ansm.sante.fr/) [↩](#ansm0)
-
-7. <a id="paca1"></a>le LABØ et Marthe Pommié : [Voir article sur prefectures-regions.gouv.fr](http://www.prefectures-regions.gouv.fr/provence-alpes-cote-dazur/Actualites/Les-agents-publics-innovent-en-Provence-Alpes-Cote-d-Azur)  [↩](#paca0)
-
-8. <a id="ditp1"></a>DITP et Mariam Chammat : [Voir article sur modernisation.gouv.fr](https://www.modernisation.gouv.fr/outils-et-methodes-pour-transformer/transition-ecologique-et-sciences-comportementales-3-questions-a-mariam-chammat-et-stephan-giraud-chefs-de-projets-a-la-ditp)  [↩](#ditp0)
+5. <a id="rgaa1"></a> RGAA 4.0 : [Voir le détail sur numerique.gouv.fr](https://www.numerique.gouv.fr/publications/rgaa-accessibilite/) [↩](#rgaa0)
