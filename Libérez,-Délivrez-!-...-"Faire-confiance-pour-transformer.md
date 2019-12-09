@@ -2,12 +2,14 @@
 * _le 28/11/19_
 * _Rapporteur : Benoit Grenier, apprenti MOA, MI/DMAT_
 
-## Sommaire
+## Sommaire<a id="toc"></a>
 * [Contexte](#Contexte)
 * [Intervention de Jean Bassères](#Basseres), directeur général de Pôle Emploi depuis 2011.
 * [Intervention de Isaac Getz](#getz), professeur et conférencier (a étudié plus de 300 organisations dans plus de 30 pays) : Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
+* [Questions du public](#questions)
+* [Annexes](#annexes)
 
-## Contexte<a id="Contexte"></a>
+## Contexte<a id="Contexte"></a>[↩](#toc)
 La transformation de l’État est consubstantielle à la transformation de son organisation et de son management. La réflexion sur des modes d’organisation plus ouverts constitue un des axes prioritaires de la transformation des services publics engagée depuis 2 ans avec la certitude que celle-ci ne sera durable que si elle est accompagnée d’un changement profond des modes de fonctionnement. La transformation vers des organisations plus souples, agiles et ouvertes est devenu un indispensable pour répondre aux attentes des usagers, moderniser l’État, renforcer l’efficacité et la qualité des services publics et améliorer le bien-être des agents publics. 
 
 Rien de cela ne sera possible si on ne réussit pas une transformation culturelle, un changement de posture organisé à tous les échelons de l’action de l’État.  Nécessite une participation pleine et entière des agents.
@@ -15,7 +17,7 @@ Rien de cela ne sera possible si on ne réussit pas une transformation culturell
 Ce changement de posture peut-il se concrétiser ? Comment faire confiance, responsabiliser, libérer des énergies et des initiatives ? Comment peut-on attendre de ce mouvement une transformation profonde et durable de l’organisation, de l’administration qui remette en son cœur les agents publiques qui la composent ?
 
 
-## JEAN BASSÈRES<a id="Basseres"></a>
+## JEAN BASSÈRES<a id="Basseres"></a>[↩](#toc)
 Pôle emploi : transformation en profondeur, fondée sur la responsabilisation et la confiance, qui a entre autres permis de redonner des marges de manœuvre et des capacités d’initiatives aux cadres et agents de pôle emploi, et d’améliorer significativement l’efficacité et la qualité du service. 
 
 ### Qu’est-ce qui détermine la mise en œuvre d’une action de transformation par la confiance ?
@@ -46,11 +48,11 @@ Pas tant que ça car :
 * Investissement dans les réseaux sociaux d’entreprise (RSE).
 
 
-## ISAAC GETZ<a id="getz"></a>
+## ISAAC GETZ<a id="getz"></a>[↩](#toc)
 Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
 ### Constats
-* D’après Gallup, le taux d’engagement1 des salariés dans leur travail est très faible en France (6%), alors qu’à l’inverse le taux de désengagement est très élevé (25%).
+* D’après Gallup, le <a id="taux0"></a>[taux d’engagement](#taux1) des salariés dans leur travail est très faible en France (6%), alors qu’à l’inverse le taux de désengagement est très élevé (25%).
 * Les salariés désengagés, en plus d’être malheureux au travail, ont tendance à saboter le travail de leurs collaborateurs. 
 * Première cause de stress au travail : le manque de contrôle sur ses tâches et les tensions avec la hiérarchie.
 
@@ -72,7 +74,7 @@ L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] 
 
 
 
-## Questions du public
+## Questions du public<a id="questions"></a>[↩](#toc)
 
 ### Quel(s) rôle(s) les dirigeants ont-ils dans la mise en place de cette transformation ?
 **Jean Bassères**
@@ -108,5 +110,5 @@ L’entreprise libérée…rend les salariés acteurs de l’entreprise. [Nous] 
 
 _NB : La transformation doit nécessairement embarquer le top management._
 
-## Annexes
-1. Taux d’engagement : taux de salariés impliqués et épanouis au travail.
+## Annexes<a id="annexes"></a>[↩](#toc)
+1. Taux d’engagement<a id="taux1"></a> : taux de salariés impliqués et épanouis au travail.[↩](#taux0)
