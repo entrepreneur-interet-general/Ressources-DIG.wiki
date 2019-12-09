@@ -6,6 +6,6 @@ Ci-dessous les CR des présentations, ateliers, etc que nous avons faits ou auxq
 Bonne lecture :-)
 * Expérimenter pour mieux innover ?
 * Accessibilité numérique : améliorer les interfaces pour tous les usagers.
-* Libérez, Délivrez ! ... "Faire confiance pour transformer" 
+* Libérez, Délivrez ! ... "Faire confiance pour transformer" [voir le CR](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Lib%C3%A9rez,-D%C3%A9livrez-!-...-%22Faire-confiance-pour-transformer)
 
 
