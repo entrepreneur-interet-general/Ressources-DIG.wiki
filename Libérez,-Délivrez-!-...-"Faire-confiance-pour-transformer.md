@@ -1,14 +1,14 @@
 ## Compte rendu des échanges
-_La Semaine de l'innovation publique 2019_
-_le 28/11/19_
-_Rapporteur : Benoit Grenier, apprenti MOA, MI/DMAT_
+* _La Semaine de l'innovation publique 2019_
+* _le 28/11/19_
+* _Rapporteur : Benoit Grenier, apprenti MOA, MI/DMAT_
 
 ## Sommaire
-* Contexte
+* [Contexte](#Contexte)
 * Intervention de Jean Bassères, directeur général de Pôle Emploi depuis 2011.
 * Intervention de Isaac Getz, professeur et conférencier (a étudié plus de 300 organisations dans plus de 30 pays) : Comment bâtir des organisations fondées sur la confiance et la responsabilité ?
 
-## Contexte
+## Contexte<a id="Contexte"></a>
 La transformation de l’État est consubstantielle à la transformation de son organisation et de son management. La réflexion sur des modes d’organisation plus ouverts constitue un des axes prioritaires de la transformation des services publics engagée depuis 2 ans avec la certitude que celle-ci ne sera durable que si elle est accompagnée d’un changement profond des modes de fonctionnement. La transformation vers des organisations plus souples, agiles et ouvertes est devenu un indispensable pour répondre aux attentes des usagers, moderniser l’État, renforcer l’efficacité et la qualité des services publics et améliorer le bien-être des agents publics. 
 
 Rien de cela ne sera possible si on ne réussit pas une transformation culturelle, un changement de posture organisé à tous les échelons de l’action de l’État.  Nécessite une participation pleine et entière des agents.
