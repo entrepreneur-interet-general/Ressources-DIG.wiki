@@ -9,9 +9,9 @@ Ci-dessous les compte-rendu des présentations, ateliers, etc que nous avons fai
 
 
 ## Ateliers
-Ci-dessous une liste d'ateliers UX utliser par les DIG
-* Le brainwriting
-* La pire idée possible
+Ci-dessous une liste d'ateliers UX utilisés par les DIG
+* [Le brainwriting](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-brainwriting)
+* [La pire idée possible](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/La-pire-id%C3%A9e-possible)
 * [Le mind mapping](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-mind-mapping)
 
 ### Conseils pour un bon atelier
