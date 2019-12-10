@@ -8,3 +8,8 @@ Ci-dessous les compte-rendu des présentations, ateliers, etc que nous avons fai
 * [Libérez, Délivrez ! ... "Faire confiance pour transformer"](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Lib%C3%A9rez,-D%C3%A9livrez-!-...-%22Faire-confiance-pour-transformer)
 
 
+## Ateliers
+Ci-dessous une liste d'ateliers UX
+* Le brainwriting
+* La pire idée possible
+* Le mind mapping
