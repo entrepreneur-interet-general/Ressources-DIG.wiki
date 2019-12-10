@@ -9,15 +9,15 @@ Ci-dessous les compte-rendu des présentations, ateliers, etc que nous avons fai
 
 
 ## Ateliers
-Ci-dessous une liste d'ateliers UX
+Ci-dessous une liste d'ateliers UX utliser par les DIG
 * Le brainwriting
 * La pire idée possible
 * [Le mind mapping](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-mind-mapping)
 
-## Conseils pour un bon atelier
+### Conseils pour un bon atelier
 
-### L’animateur
-* Choisir les participants en fonction de l'objectif a atteindre
+#### L’animateur
+* Choisir les participants (qualité et quatité) en fonction de l'objectif a atteindre
 * Chaque atelier est accompagné par un animateur.
 * L’animateur est le garant de l’animation et de la restitution de l’atelier. 
 * L’animateur est le garant de la méthode de l’atelier.
@@ -26,7 +26,7 @@ Ci-dessous une liste d'ateliers UX
 * L’animateur ne vote pas. l’animateur invite les participants à voter durant les phases de restitution.
 * Le coach met et place et démonte les ateliers.
 
-### Les participants
+#### Les participants
 Les éléments cités ci-dessous sont des messages à destination des participants
 * Rester bienveillant et courtois avec et entre tous.
 * S’écouter. Ne pas s’interrompre. 
