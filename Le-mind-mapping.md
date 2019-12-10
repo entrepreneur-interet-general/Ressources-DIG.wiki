@@ -9,7 +9,17 @@ _Recherche des idées (ici pour l'exemple dans 4 groupes)_
 
 _Exemple de schéma de structuration d’une cartographie après classement des idées_
 
-## La Logistique
-paperboard, feutres à tableau, stylos, post-it, gommettes et papier en nombre (si besoin de voter).
+## Utilisation
+Idéale pour les petits formats ou intégrer comme module dans une séquence plus grande (exemple : design sprint)
+* Nb minium : 5 
+* Nb maximum : 10 
 
-Conditions
+## La Logistique
+* une salle privatisée
+* paperboard ou tableau
+* feutres à tableau
+* stylos
+* post-it 
+* gommettes en nombre (si besoin de voter).
+
+
