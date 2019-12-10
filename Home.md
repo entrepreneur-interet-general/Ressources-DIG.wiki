@@ -15,16 +15,18 @@ Ci-dessous une liste d'ateliers UX utliser par les DIG
 * [Le mind mapping](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-mind-mapping)
 
 ### Conseils pour un bon atelier
+Participer à un atelier est parfois une source de stress pour qui n’a jamais pratiqué : peur d’être inutile, peur de la réaction des autres vis à vis de soi, peur de la hiérarchie, etc .
+Si possible, communiquer en amont vers les participants afin de les préparer à ce qu’il vont faire et comment. Ci-dessous une liste de conseils pour tous et pour tous types d’atelier.
 
 #### L’animateur
-* Choisir les participants (qualité et quatité) en fonction de l'objectif a atteindre
+* Choisir les participants (qualité et quatité) en fonction de l'objectif à atteindre.
 * Chaque atelier est accompagné par un animateur.
-* L’animateur est le garant de l’animation et de la restitution de l’atelier. 
-* L’animateur est le garant de la méthode de l’atelier.
+* L’animateur est le garant de la méthode, de l’animation de l’atelier. 
 * L’animateur doit permettre à tous les participants de s’exprimer.
-* L’animateur ne prend pas part au débat. Il est impartial.
-* L’animateur ne vote pas. l’animateur invite les participants à voter durant les phases de restitution.
+* L’animateur ne prend pas part au débat. Il est neutre et impartial.
+* L’animateur ne vote pas. l’animateur invite les participants à voter, si cela est prévu dans l'atelier.
 * Le coach met et place et démonte les ateliers.
+* Sauf indication, L’animateur est le garant de la restitution de l’atelier. 
 
 #### Les participants
 Les éléments cités ci-dessous sont des messages à destination des participants
