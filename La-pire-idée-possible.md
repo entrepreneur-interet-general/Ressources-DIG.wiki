@@ -3,7 +3,7 @@ Cette méthode a notamment pour intérêt de désinhiber le groupe, qui ne risqu
 Qui plus est, cela permet d’identifier et d’éliminer rapidement les pires idées, à défaut de faire émerger des perles d’innovation.
 
 ![pire idée possible foisonnement](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_pireIdee_Research.png)
-_schéma de recherche des idées_
+_Schéma de recherche des idées_
 
 ![pire idée possible tri et vote](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_pireIdee_result.png)
 
