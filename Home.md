@@ -12,4 +12,24 @@ Ci-dessous les compte-rendu des présentations, ateliers, etc que nous avons fai
 Ci-dessous une liste d'ateliers UX
 * Le brainwriting
 * La pire idée possible
-* Le mind mapping
+* [Le mind mapping](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-mind-mapping)
+
+## Conseils pour un bon atelier
+
+### L’animateur
+* Choisir les participants en fonction de l'objectif a atteindre
+* Chaque atelier est accompagné par un animateur.
+* L’animateur est le garant de l’animation et de la restitution de l’atelier. 
+* L’animateur est le garant de la méthode de l’atelier.
+* L’animateur doit permettre à tous les participants de s’exprimer.
+* L’animateur ne prend pas part au débat. Il est impartial.
+* L’animateur ne vote pas. l’animateur invite les participants à voter durant les phases de restitution.
+* Le coach met et place et démonte les ateliers.
+
+### Les participants
+Les éléments cités ci-dessous sont des messages à destination des participants
+* Rester bienveillant et courtois avec et entre tous.
+* S’écouter. Ne pas s’interrompre. 
+* UNe seule conversation à la fois.
+* Ici tout est possible. Ne pas se contraindre ou contredire quelqu’un avec des considérations techniques ou opérationnelles.
+* Vous êtes des experts. Faites-vous confiance. 
