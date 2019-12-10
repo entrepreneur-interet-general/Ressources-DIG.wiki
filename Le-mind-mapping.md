@@ -2,3 +2,14 @@ Une technique de représentation visuelle pour stimuler la créativité. Cet out
 * Le sujet principal se trouve au centre ;
 * Les idées liées au sujet constituent des branches et des sous-branches connectées au sujet.
 
+![Mind mapping recherche des idées](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_mindMapping_Research.png)
+_Recherche des idées (ici pour l'exemple dans 4 groupes)_
+
+![mind Mapping structuration d’une cartographie](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_mindMapping_Result.png)
+
+_Exemple de schéma de structuration d’une cartographie après classement des idées_
+
+## La Logistique
+paperboard, feutres à tableau, stylos, post-it, gommettes et papier en nombre (si besoin de voter).
+
+Conditions
