@@ -52,9 +52,9 @@ L’atelier est découpé en 2 moments consécutifs :
 2. La restitution : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
 
 #### Durée
-* Total : 2h30 à 3h00 selon le nombre d'équipes et le niveau des participants.
 * Durée de l’atelier : 1h30min à 2h 
 * Durée de la restitution : 30min à 1h 
+* Total : 2h30 à 3h00 selon le nombre d'équipes et le niveau des participants.
 
 
 ### Les rôles
