@@ -52,9 +52,9 @@ L’atelier est découpé en 2 moments consécutifs :
 2. **La restitution** : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
 
 #### Durée
-* Durée de l’atelier : 1h30min à 2h 
-* Durée de la restitution : 30min à 1h 
-* Total : 2h30 à 3h00 selon le nombre d'équipes et le niveau des participants.
+* **Durée de l’atelier** : 1 h 30 min à 2 h 
+* **Durée de la restitution** : 30 min à 1 h 
+* **Total** : 2 h 30 min à 3 h selon le nombre d'équipes et le niveau des participants.
 
 
 #### Les rôles
@@ -65,4 +65,49 @@ L’atelier est découpé en 2 moments consécutifs :
 * **Les équipiers** : Tous les membres des équipes apportent leur savoir-faire pour accomplir les tâches. Chaque équipe contient un rapporteur qui échange avec le PO.
 * **Le rapporteur** : Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
 
+
+## Détail des phases
+
+### La préparation
+
+1. Mise en place du plateau et des tableaux préparés à l’avance par l’animateur. Mise à disposition des pièces du puzzle sur les tables, en vrac. **Durée** : quelques instants
+2. Explications avant de commencer à manipuler les pièces du puzzle. **Durée** : 10 min
+3. Formation des équipes : De 4 à 6 personne. 1 équipes par table. **Durée** : 5 à 10 min selon la méthode (tirage au sort ou autre.)
+* **Durée totale** : 15 à 20 min
+
+### La mise en place
+1. Autour du ScrumMaster ou du coach, les équipes prennent connaissance de l’objectif. 
+2. Chaque équipe construit sa backlog. Pour cela, tour à tour, en sélectionnant les personnages à assembler, l’équipe s’engage à accomplir ses tâches durant l’atelier.
+3. Chaque équipe désigne un rapporteur.
+4. Chaque équipe prend place sur une table
+* **Durée totale** : 15 à 30 min
+
+> A noter : Si les participants en font la demande, Il est possible de laisser les équipes et les équipiers échanger en amont du premier sprint pour qu’ensemble ils construisent une première version de leur méthodologie de collaboration. prévoir une durée maximum 15 min : à ajouter ou retirer selon le planning de l’atelier.
+
+
+La production
+Durée totale : 6 min
+Les équipes réalisent les objectifs fixés : ici construire les personnages qu’elles ont inscrit dans leur backlog. Pour cela elles doivent trier, assembler et partager des pièces avec les autres équipes.
+
+
+La synchronisation
+Durée totale : 4 min
+Autour du PO et si le contenu de la production de leur équipe est suffisant, les rapporteurs apportent le résultat du travail de leur équipe pour intégration (ici sur une table spécifique). 
+Si cela est possible, des éléments sont assemblés pour former un tout.
+
+A noter
+Il est acceptable que le premier sprint soit vide. Les équipes et les équipiers ne se connaissent pas suffisamment, les automatismes ne sont pas acquis et les méthodes partage ne sont pas efficaces. D’autant plus si les participants n’ont pas échangé lors de la mise en place.
+
+
+L’amélioration
+Durée totale : 10 min
+Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et les difficultés de la phase de Production. Des améliorations sont proposées et validées.
+
+A noter
+Il est possible que les participants ne proposent aucune amélioration. C’est le rôle du ScrumMaster de relancer et d’expliciter le besoin de cette phase.
+
+
+Déroulement de la restitution
+Autour du coach, les participants font un bilan sur l’atelier et réfléchissent à des applications de la méthode dans leur quotidien ou sur du pilotage de projet.
+Selon le besoin, les échanges sont triés et listés sur des post-it.
 
