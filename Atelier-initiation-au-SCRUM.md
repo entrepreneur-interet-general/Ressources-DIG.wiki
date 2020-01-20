@@ -57,21 +57,12 @@ L’atelier est découpé en 2 moments consécutifs :
 * Total : 2h30 à 3h00 selon le nombre d'équipes et le niveau des participants.
 
 
-### Les rôles
+#### Les rôles
 
-#### Le client 
-Le commanditaire de l’objectif. le seul rôle qui ne fait partie d’aucune équipe.
-
-#### Le Product Owner
-Dis aussi « PO ». C’est un expert métier qui définit, priorise et valide les spécifications fonctionnelles. Il est une passerelle entre le client et la.es équipe.s.
-
-#### Le ScrumMaster 
-Le garant du cadre de la méthodologie Scrum. Par ses compétences humaines, il facilite la communication au sein de l’équipe et cherche à améliorer la productivité et le savoir-faire des équipes.
-
-#### Les équipiers 
-Tous les membres des équipes apportent leur savoir-faire pour accomplir les tâches. Chaque équipe contient un rapporteur qui échange avec le PO.
-
-#### Le rapporteur 
-Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
+* **Le client** : Le commanditaire de l’objectif. le seul rôle qui ne fait partie d’aucune équipe.
+* **Le Product Owner** : Dis aussi « PO ». C’est un expert métier qui définit, priorise et valide les spécifications fonctionnelles. Il est une passerelle entre le client et la.es équipe.s.
+* **Le ScrumMaster** : Le garant du cadre de la méthodologie Scrum. Par ses compétences humaines, il facilite la communication au sein de l’équipe et cherche à améliorer la productivité et le savoir-faire des équipes.
+* **Les équipiers** : Tous les membres des équipes apportent leur savoir-faire pour accomplir les tâches. Chaque équipe contient un rapporteur qui échange avec le PO.
+* **Le rapporteur** : Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
 
 
