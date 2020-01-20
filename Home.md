@@ -13,6 +13,7 @@ Ci-dessous une liste d'ateliers UX utilisés par les DIG
 * [Le brainwriting](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-brainwriting)
 * [La pire idée possible](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/La-pire-id%C3%A9e-possible)
 * [Le mind mapping](https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Le-mind-mapping)
+* [Atelier initiation au SCRUM] (https://github.com/entrepreneur-interet-general/Ressources-DIG/wiki/Atelier-initiation-au-SCRUM)
 
 ### Conseils pour un bon atelier
 Participer à un atelier est parfois une source de stress pour qui n’a jamais pratiqué : peur d’être inutile, peur de la réaction des autres vis à vis de soi, peur de la hiérarchie, etc .
