@@ -46,7 +46,7 @@ Les éléments cités ci-dessous sont des messages à destination des participan
 
 ## Méthodologie
 
-### Déroulement
+### Déroulement global
 L’atelier est découpé en 2 moments consécutifs : 
 1. **L’initiation** : les participants construisent le puzzle selon des objectifs qu’il se sont fixés (backlog), dans un temps limité et équivalent pour tous (sprint) et dans les rôles définis (PO, scrumMasteur, etc). Après un temps de préparation et de mise en place avec les participants, l’atelier se déroule en 3 phases : Production, Synchronisation et Amélioration. Ce cycle de phases (sprint) est répété entre 4 et 6 fois pour obtenir un résultat qualitatif et quantitatif. 
 2. **La restitution** : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
@@ -66,7 +66,7 @@ L’atelier est découpé en 2 moments consécutifs :
 * **Le rapporteur** : Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
 
 
-## Détail des phases
+## Détail des phases de l'initiation
 
 ### La préparation
 
@@ -82,32 +82,42 @@ L’atelier est découpé en 2 moments consécutifs :
 4. Chaque équipe prend place sur une table
 * **Durée totale** : 15 à 30 min
 
-> A noter : Si les participants en font la demande, Il est possible de laisser les équipes et les équipiers échanger en amont du premier sprint pour qu’ensemble ils construisent une première version de leur méthodologie de collaboration. prévoir une durée maximum 15 min : à ajouter ou retirer selon le planning de l’atelier.
+> _A noter : Si les participants en font la demande, Il est possible de laisser les équipes et les équipiers échanger en amont du premier sprint pour qu’ensemble ils construisent une première version de leur méthodologie de collaboration. prévoir une durée maximum 15 min : à ajouter ou retirer selon le planning de l’atelier._
 
 
-La production
-Durée totale : 6 min
+### La production
 Les équipes réalisent les objectifs fixés : ici construire les personnages qu’elles ont inscrit dans leur backlog. Pour cela elles doivent trier, assembler et partager des pièces avec les autres équipes.
+* **Durée totale** : 6 min
 
-
-La synchronisation
-Durée totale : 4 min
+### La synchronisation
 Autour du PO et si le contenu de la production de leur équipe est suffisant, les rapporteurs apportent le résultat du travail de leur équipe pour intégration (ici sur une table spécifique). 
 Si cela est possible, des éléments sont assemblés pour former un tout.
+* **Durée totale** : 4 min
 
-A noter
-Il est acceptable que le premier sprint soit vide. Les équipes et les équipiers ne se connaissent pas suffisamment, les automatismes ne sont pas acquis et les méthodes partage ne sont pas efficaces. D’autant plus si les participants n’ont pas échangé lors de la mise en place.
+> _A noter : Il est acceptable que le premier sprint soit vide. Les équipes et les équipiers ne se connaissent pas suffisamment, les automatismes ne sont pas acquis et les méthodes partage ne sont pas efficaces. D’autant plus si les participants n’ont pas échangé lors de la mise en place._
 
 
-L’amélioration
-Durée totale : 10 min
+### L’amélioration
 Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et les difficultés de la phase de Production. Des améliorations sont proposées et validées.
+* **Durée totale** : 10 min
 
-A noter
-Il est possible que les participants ne proposent aucune amélioration. C’est le rôle du ScrumMaster de relancer et d’expliciter le besoin de cette phase.
+> _A noter : Il est possible que les participants ne proposent aucune amélioration. C’est le rôle du ScrumMaster de relancer et d’expliciter le besoin de cette phase._
 
 
-Déroulement de la restitution
-Autour du coach, les participants font un bilan sur l’atelier et réfléchissent à des applications de la méthode dans leur quotidien ou sur du pilotage de projet.
-Selon le besoin, les échanges sont triés et listés sur des post-it.
+## Déroulement de la restitution
+Autour du coach, les participants font un bilan sur l’atelier et réfléchissent à des applications de la méthode dans leur quotidien ou sur du pilotage de projet. Selon le besoin, les échanges peuvent être avec des ateliers plus légers (brainstorming, pire idée possible, carte d’émotion) qui seront à récupérer à la fin.
+
+## Exemple de planning
+De la prise de la salle jusqu’à sa libération et en incluant des glissements.
+* 30 min : Installation 
+* 30 min : Accueil des participants
+* 15 min : Préparation
+* 15 min : Mise en place
+* 20 min : Sprint 1
+* 20 min : Sprint 2
+* 20 min : Sprint 3
+* 20 min : Sprint 4
+* 20 min : Sprint 5
+* 45 min : Restitution 
+* 15 min : Rangement
 
