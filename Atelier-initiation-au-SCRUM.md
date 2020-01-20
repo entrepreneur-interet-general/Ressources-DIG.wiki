@@ -48,8 +48,8 @@ Les éléments cités ci-dessous sont des messages à destination des participan
 
 ### Déroulement
 L’atelier est découpé en 2 moments consécutifs : 
-1. L’initiation : les participants construisent le puzzle selon des objectifs qu’il se sont fixés (backlog), dans un temps limité et équivalent pour tous (sprint) et dans les rôles définis (PO, scrumMasteur, etc). Après un temps de préparation et de mise en place avec les participants, l’atelier se déroule en 3 phases : Production, Synchronisation et Amélioration. Ce cycle de phases (sprint) est répété entre 4 et 6 fois pour obtenir un résultat qualitatif et quantitatif. 
-2. La restitution : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
+1. **L’initiation** : les participants construisent le puzzle selon des objectifs qu’il se sont fixés (backlog), dans un temps limité et équivalent pour tous (sprint) et dans les rôles définis (PO, scrumMasteur, etc). Après un temps de préparation et de mise en place avec les participants, l’atelier se déroule en 3 phases : Production, Synchronisation et Amélioration. Ce cycle de phases (sprint) est répété entre 4 et 6 fois pour obtenir un résultat qualitatif et quantitatif. 
+2. **La restitution** : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
 
 #### Durée
 * Durée de l’atelier : 1h30min à 2h 
