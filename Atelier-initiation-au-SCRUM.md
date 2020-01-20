@@ -55,7 +55,7 @@ L’atelier est découpé en 2 moments consécutifs :
 * Durée de la restitution : 30min à 1h 
 
 ### Les rôles
-####Le client 
+#### Le client 
 Le commanditaire de l’objectif. le seul rôle qui ne fait partie d’aucune équipe.
 
 #### Le Product Owner
