@@ -18,6 +18,9 @@ Des équipes collaborent à la construction d’un objectif commun. L’atelier 
 * A faire des prévisions sur les livrables en toute transparence, à identifier les obstacles d’organisation, à s’améliorer dans ce contexte.
 
 
+***
+
+
 ## Organisation
 
 ### Participants
@@ -44,11 +47,14 @@ Les éléments cités ci-dessous sont des messages à destination des participan
 * Vous êtes des experts. Faites-vous confiance. 
 
 
+***
+
+
 ## Méthodologie
 
 ### Déroulement global
 L’atelier est découpé en 2 moments consécutifs : 
-1. **L’initiation** : les participants construisent le puzzle selon des objectifs qu’il se sont fixés (backlog), dans un temps limité et équivalent pour tous (sprint) et dans les rôles définis (PO, scrumMasteur, etc). Après un temps de préparation et de mise en place avec les participants, l’atelier se déroule en 3 phases : Production, Synchronisation et Amélioration. Ce cycle de phases (sprint) est répété entre 4 et 6 fois pour obtenir un résultat qualitatif et quantitatif. 
+1. **L’initiation** : les participants construisent le puzzle selon des objectifs qu’il se sont fixés (backlog), dans un temps limité et équivalent pour tous (sprint) et dans les rôles définis (PO, scrumMasteur, etc). Après un temps de préparation et de mise en place avec les participants, l’atelier se déroule en 3 phases de quelques minutes chacune : Production, Synchronisation et Amélioration. Ce cycle de phases (sprint) est répété entre 4 et 6 fois pour obtenir un résultat qualitatif et quantitatif. 
 2. **La restitution** : autour du coach, les participants font un bilan puis un échange sur la méthode SCRUM et ses applications dans le pilotage de projet.
 
 #### Durée
@@ -66,6 +72,9 @@ L’atelier est découpé en 2 moments consécutifs :
 * **Le rapporteur** : Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
 
 
+***
+
+
 ## Détail des phases de l'initiation
 
 ### La préparation
@@ -75,7 +84,10 @@ L’atelier est découpé en 2 moments consécutifs :
 3. Formation des équipes : De 4 à 6 personne. 1 équipes par table. **Durée** : 5 à 10 min selon la méthode (tirage au sort ou autre.)
 * **Durée totale** : 15 à 20 min
 
-### La mise en place
+![Exemple de backlog avec le puzzle "Le village d'Astérix"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_backlog.png) 
+
+
+### La planification
 1. Autour du ScrumMaster ou du coach, les équipes prennent connaissance de l’objectif. 
 2. Chaque équipe construit sa backlog. Pour cela, tour à tour, en sélectionnant les personnages à assembler, l’équipe s’engage à accomplir ses tâches durant l’atelier.
 3. Chaque équipe désigne un rapporteur.
@@ -87,25 +99,35 @@ L’atelier est découpé en 2 moments consécutifs :
 
 ### La production
 Les équipes réalisent les objectifs fixés : ici construire les personnages qu’elles ont inscrit dans leur backlog. Pour cela elles doivent trier, assembler et partager des pièces avec les autres équipes.
-* **Durée totale** : 6 min
+* **Durée totale** : environ 5 min
 
 ### La synchronisation
-Autour du PO et si le contenu de la production de leur équipe est suffisant, les rapporteurs apportent le résultat du travail de leur équipe pour intégration (ici sur une table spécifique). 
-Si cela est possible, des éléments sont assemblés pour former un tout.
-* **Durée totale** : 4 min
+Autour du PO et si le contenu de la production de leur équipe est suffisant, les rapporteurs apportent le résultat du travail de leur équipe pour intégration (ici sur une table spécifique). Si cela est possible, des éléments sont assemblés pour former un tout. Les équipes qui le souhaitent peuvent prendre de nouvelles tâches.
+* **Durée totale** : environ 5 min
 
 > _A noter : Il est acceptable que le premier sprint soit vide. Les équipes et les équipiers ne se connaissent pas suffisamment, les automatismes ne sont pas acquis et les méthodes partage ne sont pas efficaces. D’autant plus si les participants n’ont pas échangé lors de la mise en place._
 
 
 ### L’amélioration
 Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et les difficultés de la phase de Production. Des améliorations sont proposées et validées.
-* **Durée totale** : 10 min
+* **Durée totale** : 5 à 10 min
 
 > _A noter : Il est possible que les participants ne proposent aucune amélioration. C’est le rôle du ScrumMaster de relancer et d’expliciter le besoin de cette phase._
 
 
+![Exemple de déroulement en 3 sprint"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_sprints.png)
+Exemple de déroulement en 3 sprint
+
+
+***
+
+
 ## Déroulement de la restitution
 Autour du coach, les participants font un bilan sur l’atelier et réfléchissent à des applications de la méthode dans leur quotidien ou sur du pilotage de projet. Selon le besoin, les échanges peuvent être avec des ateliers plus légers (brainstorming, pire idée possible, carte d’émotion) qui seront à récupérer à la fin.
+
+
+***
+
 
 ## Exemple de planning
 De la prise de la salle jusqu’à sa libération et en incluant des glissements.
