@@ -81,7 +81,7 @@ L’atelier est découpé en 2 moments consécutifs :
 
 1. Mise en place du plateau et des tableaux préparés à l’avance par l’animateur. Mise à disposition des pièces du puzzle sur les tables, en vrac. **Durée** : quelques instants
 2. Explications avant de commencer à manipuler les pièces du puzzle. **Durée** : 10 min
-3. Formation des équipes : De 4 à 6 personne. 1 équipes par table. **Durée** : 5 à 10 min selon la méthode (tirage au sort ou autre.)
+3. Formation des équipes. Chaque équipe désigne un rapporteur : De 4 à 6 personne. 1 équipes par table. **Durée** : 5 à 10 min selon la méthode (tirage au sort ou autre.)
 * **Durée totale** : 15 à 20 min
 
 ![Exemple de backlog avec le puzzle "Le village d'Astérix"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_backlog.png) 
@@ -89,9 +89,8 @@ L’atelier est découpé en 2 moments consécutifs :
 
 ### La planification
 1. Autour du ScrumMaster ou du coach, les équipes prennent connaissance de l’objectif. 
-2. Chaque équipe construit sa backlog. Pour cela, tour à tour, en sélectionnant les personnages à assembler, l’équipe s’engage à accomplir ses tâches durant l’atelier.
-3. Chaque équipe désigne un rapporteur.
-4. Chaque équipe prend place sur une table
+2. Chaque équipe construit sa backlog (sprint backlog). Pour cela, tour à tour, en sélectionnant les personnages à assembler, les équipes s’engagent à accomplir ses tâches durant le sprint.
+3. Chaque équipe prend place sur une table
 * **Durée totale** : 15 à 30 min
 
 > _A noter : Si les participants en font la demande, Il est possible de laisser les équipes et les équipiers échanger en amont du premier sprint pour qu’ensemble ils construisent une première version de leur méthodologie de collaboration. prévoir une durée maximum 15 min : à ajouter ou retirer selon le planning de l’atelier._
@@ -142,4 +141,14 @@ De la prise de la salle jusqu’à sa libération et en incluant des glissements
 * 20 min : Sprint 5
 * 45 min : Restitution 
 * 15 min : Rangement
+
+***
+
+## Sources
+* https://fr.wikipedia.org/wiki/Scrum_(d%C3%A9veloppement)
+* https://agiliste.fr/guide-de-demarrage-scrum/
+* https://www.thierry-pigot.fr/scrum-en-moins-de-10-minutes/
+* https://www.unow.fr/blog/le-coin-des-experts/product-owner/
+* http://www.aubryconseil.com/post/Asterix-et-la-grande-echelle
+* http://www.agilex.fr/2015/03/lagilite-chez-les-gaulois/#more-2401
 
