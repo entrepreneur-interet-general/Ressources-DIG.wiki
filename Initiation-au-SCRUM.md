@@ -1,26 +1,46 @@
-## Résumé
-Des équipes collaborent à la construction d’un objectif commun. L’atelier est découpée en 2 moments consécutifs selon le nombre d’équipes et le niveau des participants.
+## L'atelier
+
+### C'est quoi le SCRUM ?
+Scrum est un schéma d’organisation de développement de produits complexes. Il est défini par ses créateurs comme un « cadre de travail holistique itératif qui se concentre sur les buts communs en livrant de manière productive et créative des produits de la plus grande valeur possible ». Scrum est considéré comme un groupe de pratiques répondant pour la plupart aux préconisations du [Manifeste Agile](https://fr.wikipedia.org/wiki/Manifeste_agile) (_source wikipédia_).
+
+
+<a name="sommaire"></a>
+### Sommaire
+* [Résumé de l'atelier](#resume)
+* [Objectifs et gains](#gains)
+* [Organisation](#organisation)
+* [Méthodologie](#methodologie)
+* [L'initiation](#initiation)
+* [La restitution](#restitution)
+* [Exemple de planning](#planning)
+* [Sources](#sources)
+
+<a name="resume"></a>
+### Résumé
+Des équipes collaborent à la construction d’un objectif commun. L’atelier est découpée en 2 moments consécutifs (initiation et restitution) dont la durée varient selon le nombre d’équipes et le niveau des participants. 
 
 ![image du puzzle vilalg Astérix](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/AtelierSCRUM_puzzle.png)
 
 
-## Objectifs et gains
-### Objectif majeur
+<a name="gains"></a>
+### Objectifs et gains
+
+#### Objectif majeur
 * Introduction à la méthodologie SCRUM : Un des principaux schémas d’organisation de développement de produits complexes.  
 
-### Objectifs secondaires
+#### Objectifs secondaires
 * Rapprocher des personnes qui ne se connaissent peu ou pas.
 * Initier une réflexion sur les notions de collaboration, coordination et circulation d’information pour initier une prise de conscience : « chacun contribue au succès du groupe ».
 
-### Gains pédagogiques
+#### Gains pédagogiques
 * Provoquer des conversations, visualiser les chemins de la décision.
 * Apprendre à s’organiser en équipe (feature teams, PO, etc), à travailler ensemble, à se synchroniser à plusieurs équipes, à prioriser selon la valeur, à intégrer en continu.
 * A faire des prévisions sur les livrables en toute transparence, à identifier les obstacles d’organisation, à s’améliorer dans ce contexte.
 
-
+[Retour au sommaire](#sommaire)
 ***
 
-
+<a name="organisation"></a>
 ## Organisation
 
 ### Participants
@@ -46,10 +66,10 @@ Les éléments cités ci-dessous sont des messages à destination des participan
 * 1 seule conversation à la fois.
 * Vous êtes des experts. Faites-vous confiance. 
 
-
+[Retour au sommaire](#sommaire)
 ***
 
-
+<a name="methodologie"></a>
 ## Méthodologie
 
 ### Déroulement global
@@ -71,10 +91,10 @@ L’atelier est découpé en 2 moments consécutifs :
 * **Les équipiers** : Tous les membres des équipes apportent leur savoir-faire pour accomplir les tâches. Chaque équipe contient un rapporteur qui échange avec le PO.
 * **Le rapporteur** : Le porte-parole de son équipe auprès du PO (réussites et difficultés) et le garant de la livraison de la production de son équipe.
 
-
+[Retour au sommaire](#sommaire)
 ***
 
-
+<a name="initiation"></a>
 ## Détail des phases de l'initiation
 
 ### La préparation
@@ -94,7 +114,6 @@ L’atelier est découpé en 2 moments consécutifs :
 * **Durée totale** : 15 à 30 min
 
 > _A noter : Si les participants en font la demande, Il est possible de laisser les équipes et les équipiers échanger en amont du premier sprint pour qu’ensemble ils construisent une première version de leur méthodologie de collaboration. prévoir une durée maximum 15 min : à ajouter ou retirer selon le planning de l’atelier._
-
 
 ### La production
 Les équipes réalisent les objectifs fixés : ici construire les personnages qu’elles ont inscrit dans leur backlog. Pour cela elles doivent trier, assembler et partager des pièces avec les autres équipes.
@@ -117,17 +136,17 @@ Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et
 ![Exemple de déroulement en 3 sprint"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_sprints.png)
 Exemple de déroulement en 3 sprint
 
-
+[Retour au sommaire](#sommaire)
 ***
 
-
+<a name="restitution"></a>
 ## Déroulement de la restitution
 Autour du coach, les participants font un bilan sur l’atelier et réfléchissent à des applications de la méthode dans leur quotidien ou sur du pilotage de projet. Selon le besoin, les échanges peuvent être avec des ateliers plus légers (brainstorming, pire idée possible, carte d’émotion) qui seront à récupérer à la fin.
 
-
+[Retour au sommaire](#sommaire)
 ***
 
-
+<a name="planning"></a>
 ## Exemple de planning
 De la prise de la salle jusqu’à sa libération et en incluant des glissements.
 * 30 min : Installation 
@@ -142,9 +161,13 @@ De la prise de la salle jusqu’à sa libération et en incluant des glissements
 * 45 min : Restitution 
 * 15 min : Rangement
 
+
+[Retour au sommaire](#sommaire)
 ***
 
+<a name="sources"></a>
 ## Sources
+* https://fr.wikipedia.org/wiki/Manifeste_agile
 * https://fr.wikipedia.org/wiki/Scrum_(d%C3%A9veloppement)
 * https://agiliste.fr/guide-de-demarrage-scrum/
 * https://www.thierry-pigot.fr/scrum-en-moins-de-10-minutes/
@@ -152,3 +175,4 @@ De la prise de la salle jusqu’à sa libération et en incluant des glissements
 * http://www.aubryconseil.com/post/Asterix-et-la-grande-echelle
 * http://www.agilex.fr/2015/03/lagilite-chez-les-gaulois/#more-2401
 
+[Retour au sommaire](#sommaire)
