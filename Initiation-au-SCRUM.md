@@ -125,6 +125,9 @@ Autour du PO et si le contenu de la production de leur équipe est suffisant, le
 
 > _A noter : Il est acceptable que le premier sprint soit vide. Les équipes et les équipiers ne se connaissent pas suffisamment, les automatismes ne sont pas acquis et les méthodes partage ne sont pas efficaces. D’autant plus si les participants n’ont pas échangé lors de la mise en place._
 
+![Exemple de déroulement en 3 sprint"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_sprints.png)
+Exemple de déroulement en 3 sprints
+
 
 ### L’amélioration
 Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et les difficultés de la phase de Production. Des améliorations sont proposées et validées.
@@ -133,8 +136,7 @@ Autour leurs équipes, les rapporteurs et le PO échangent sur les réussites et
 > _A noter : Il est possible que les participants ne proposent aucune amélioration. C’est le rôle du ScrumMaster de relancer et d’expliciter le besoin de cette phase._
 
 
-![Exemple de déroulement en 3 sprint"](https://github.com/entrepreneur-interet-general/Ressources-DIG/blob/master/img/img_atelier_asterix_sprints.png)
-Exemple de déroulement en 3 sprint
+
 
 [Retour au sommaire](#sommaire)
 ***
